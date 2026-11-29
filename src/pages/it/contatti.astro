@@ -6,8 +6,8 @@ import { route } from '../../i18n/routes';
 const lang = 'it';
 ---
 <PageLayout title={`Contatti – ${SITE_NAMES[lang]}`} description="Scrivi all’editore di ZTL Orari: segnala un orario cambiato, una zona nuova o una sospensione, una domanda sul metodo, oppure chiedi di inserire lo strumento sul tuo sito." lang={lang} noindex={true} breadcrumbs={[{ label: 'Contatti' }]} showAuthor={false}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold md:text-4xl">Contatti</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Contatti</h1>
     <p>Un solo indirizzo, letto ogni settimana: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Non c’è una linea telefonica e non richiamiamo nessuno: questo sito non vende nulla.</p>
     <h2>Segnalare un orario sbagliato</h2>
     <p>Indica la città, la zona e il link della pagina del comune o dell’ordinanza che riporta l’orario corretto. Una foto del cartello al varco aiuta, purché non mostri targhe o persone. Non mandarci mai il verbale o la targa: non ci servono. La procedura è nella <a href={route('editorial', lang)}>politica editoriale</a>.</p>

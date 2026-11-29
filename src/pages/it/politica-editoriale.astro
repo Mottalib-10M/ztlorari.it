@@ -5,8 +5,8 @@ import { route } from '../../i18n/routes';
 const lang = 'it';
 ---
 <PageLayout title={`Politica editoriale – ${SITE_NAMES[lang]}`} description="Da dove vengono gli orari delle ZTL e gli importi della multa pubblicati qui, chi ne risponde, come vengono riletti e che cosa succede quando si segnala un errore." lang={lang} noindex={true} breadcrumbs={[{ label: 'Politica editoriale' }]} showAuthor={false}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold md:text-4xl">Politica editoriale e delle correzioni</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Politica editoriale e delle correzioni</h1>
     <p>Un orario sbagliato fa entrare qualcuno in una ZTL accesa: una multa da pagare. Ecco da dove vengono i nostri orari e che cosa facciamo quando uno è sbagliato.</p>
     <h2>Responsabilità</h2><p>{AUTHOR_NAME} risponde di ogni orario, importo e scadenza degli strumenti. Un orario che non corrisponde alla sua fonte si segnala a <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
     <h2>Solo fonti primarie</h2>

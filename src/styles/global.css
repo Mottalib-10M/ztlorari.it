@@ -138,17 +138,18 @@ html, body { overflow-x: clip; }
 header nav[aria-label] { background: #00703C !important; border-bottom: 5px solid #CE2B37 !important; }
 header nav[aria-label] > div:first-child, header nav[aria-label] > div:first-child a, header nav[aria-label] > div:first-child button, header nav[aria-label] > div:first-child span { color: #FFFFFF !important; }
 header nav[aria-label] > div:first-child a:hover, header nav[aria-label] .nav-dropdown-trigger:hover { background: rgba(255,255,255,.14) !important; }
-header nav[aria-label] .nav-dropdown-panel, header nav[aria-label] .nav-dropdown-panel * { color: #0F172A !important; }
+header nav[aria-label] > div:first-child .nav-dropdown-panel, header nav[aria-label] > div:first-child .nav-dropdown-panel * { color: #0F172A !important; }
 header nav[aria-label] .nav-dropdown-panel { background: #FFFFFF !important; }
 #mobile-menu { background: #FFFFFF !important; }
 #mobile-menu, #mobile-menu a, #mobile-menu span, #mobile-menu button { color: #0F172A !important; }
 header nav[aria-label] img { background: #FFFFFF; border-radius: 7px; padding: 2px; }
-main > div.max-w-6xl > header:has(h1) { background: #00703C !important; box-shadow: 0 0 0 100vmax #00703C; clip-path: inset(0 -100vmax); padding-top: 1.1rem !important; padding-bottom: 1.4rem !important; margin-bottom: 0 !important; border: 0 !important; }
-:is(main > div.max-w-6xl > header:has(h1)), :is(main > div.max-w-6xl > header:has(h1)) :not(svg, svg *) { color: #FFFFFF !important; border-color: rgba(255,255,255,.35) !important; }
-:is(main > div.max-w-6xl > header:has(h1)) a { text-decoration: underline; text-decoration-color: #CE2B37; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-:is(main > div.max-w-6xl > header:has(h1)) h1 { letter-spacing: -0.02em; }
-:is(main > div.max-w-6xl > header:has(h1)) :is(a,li,div,span)[class*="bg-"]:not(h1) { background: rgba(255,255,255,.12) !important; }
-:is(main > div.max-w-6xl > header:has(h1)) :is(a,button)[class*="bg-"] { background: #CE2B37 !important; color: #FFFFFF !important; border-color: #CE2B37 !important; text-decoration: none; }
+/* Bandeau unique (recette du 2026-11-28) : un seul conteneur peint [data-bandeau] dans BaseLayout, sur toutes les pages ; plus de sélecteur de structure qui rate le titre dès qu'un <article> l'enveloppe. */
+main > [data-bandeau] { background: #00703C; padding-bottom: 1.4rem; }
+main > [data-bandeau], main > [data-bandeau] :not(svg, svg *) { color: #FFFFFF !important; border-color: rgba(255,255,255,.35) !important; }
+main > [data-bandeau] a { text-decoration: underline; text-decoration-color: #CE2B37; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+main > [data-bandeau] h1 { letter-spacing: -0.02em; }
+main > [data-bandeau] :is(a,li,div,span)[class*="bg-"]:not(h1) { background: rgba(255,255,255,.12) !important; }
+main > [data-bandeau] :is(a,button)[class*="bg-"] { background: #CE2B37 !important; color: #FFFFFF !important; border-color: #CE2B37 !important; text-decoration: none; }
 main astro-island > div[class*="rounded"]:first-child { background: #FFFFFF !important; border-top: 6px solid #CE2B37 !important; }
 main > div.max-w-6xl > :is(section,div.prose,div.clamp):nth-of-type(odd) { background: #E0EEE8; box-shadow: 0 0 0 100vmax #E0EEE8; clip-path: inset(0 -100vmax); padding-top: 1.2rem; padding-bottom: 1.2rem; }
 main h2:not(footer h2) { color: #00703C !important; text-decoration: none; border-bottom: 5px solid #CE2B37; padding-bottom: .3rem; width: fit-content; }
@@ -165,6 +166,6 @@ footer { background: #0F2A1C !important; border-top: 6px solid #CE2B37 !importan
 footer, footer *:not(svg, svg *) { color: #E5E7EB !important; border-color: rgba(255,255,255,.18) !important; }
 footer [class*="bg-"]:not(footer) { background: transparent !important; }
 footer a { text-decoration-color: #CE2B37 !important; }
-/* bandeau collé à l'en-tête : plus de bande blanche entre la barre du site et le bandeau du titre */
-main > div.max-w-6xl > header:has(h1):first-child { clip-path: inset(-1rem -100vmax 0) !important; }
+/* Formulaire court à côté d'un long résultat : il reste à l'écran (pas de grand vide sous la colonne, MASTERFACTORY §17.2), seulement si l'écran le montre en entier. */
+@media (min-width: 1024px) and (min-height: 700px) { main [class*="lg:grid-cols"] > form { position: sticky; top: 5rem; } }
 /* === fin de la charte du pays === */

@@ -5,8 +5,8 @@ import { route } from '../../i18n/routes';
 const lang = 'en';
 ---
 <PageLayout title={`Editorial policy – ${SITE_NAMES[lang]}`} description="Where the ZTL hours and fine amounts published here come from, who is responsible for them, how they are read again and what happens when an error is reported to us." lang={lang} noindex={true} breadcrumbs={[{ label: 'Editorial policy' }]} showAuthor={false}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold md:text-4xl">Editorial and corrections policy</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Editorial and corrections policy</h1>
     <p>A wrong timetable sends someone into an active ZTL: a fine to pay. Here is where our hours come from and what we do when one is wrong.</p>
     <h2>Responsibility</h2><p>{AUTHOR_NAME} is responsible for every time, amount and deadline in the tools. A timetable that does not match its source can be reported to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
     <h2>Primary sources only</h2>

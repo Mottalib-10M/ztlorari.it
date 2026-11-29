@@ -9,7 +9,7 @@ const lang = 'it';
 const nZone = DATI.citta.reduce((s, c) => s + c.zone.length, 0);
 ---
 <PageLayout title="ZTL Orari, chi siamo: chi trascrive gli orari delle ZTL" description="Chi pubblica ZTL Orari, perché uno strumento neutrale sugli orari ZTL, da dove vengono orari e importi delle multe, che cosa non siamo, come segnalare errori." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'Chi siamo', path: route('about', lang) }])]} breadcrumbs={[{ label: 'Chi siamo' }]}>
-  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Chi pubblica ZTL Orari</h1></header>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Chi pubblica ZTL Orari</h1></header>
   <div class="prose prose-slate max-w-none">
     <div class="not-prose mb-6"><p class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</p><p class="text-navy-700">{AUTHOR_ROLE[lang]}</p></div>
     <p>ZTL Orari è pubblicato da Radif Partners. Risponde a una domanda che ci si fa davanti a un varco o prima di partire: la ZTL è attiva adesso, e se lo è, fino a quando?</p>

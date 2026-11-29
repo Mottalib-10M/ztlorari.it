@@ -9,7 +9,7 @@ const lang = 'en';
 const nZone = DATI.citta.reduce((s, c) => s + c.zone.length, 0);
 ---
 <PageLayout title="ZTL Orari, about us: who transcribes Italy’s ZTL hours" description="Who publishes ZTL Orari, why a neutral tool for Italian ZTL hours, where the hours and fine amounts come from, what we are not and how to report an error." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path: route('about', lang) }])]} breadcrumbs={[{ label: 'About' }]}>
-  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Who publishes ZTL Orari</h1></header>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Who publishes ZTL Orari</h1></header>
   <div class="prose prose-slate max-w-none">
     <div class="not-prose mb-6"><p class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</p><p class="text-navy-700">{AUTHOR_ROLE[lang]}</p></div>
     <p>ZTL Orari is published by Radif Partners. It answers the question drivers ask in front of a camera gate or before setting off: is the ZTL active now, and if so, until when?</p>
