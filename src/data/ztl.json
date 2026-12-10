@@ -179,7 +179,18 @@
      "note": {
       "it": "Limite di 30 km/h quando è attiva.",
       "en": "30 km/h speed limit while active."
-     }
+     },
+     "sospensioni": [
+      {
+       "mesi": [
+        8
+       ],
+       "nota": {
+        "it": "In agosto la ZTL notturna non è attiva.",
+        "en": "The night ZTL is not active in August."
+       }
+      }
+     ]
     },
     {
      "id": "san-lorenzo",
@@ -243,6 +254,17 @@
        ],
        "da": "23:00",
        "a": "03:00"
+      }
+     ],
+     "sospensioni": [
+      {
+       "mesi": [
+        8
+       ],
+       "nota": {
+        "it": "In agosto la ZTL notturna non è attiva.",
+        "en": "The night ZTL is not active in August."
+       }
       }
      ]
     },

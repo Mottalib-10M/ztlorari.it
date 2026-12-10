@@ -34,7 +34,7 @@ export default defineGuide({
     body: (h) => `<h2>Tutte le ZTL notturne del sito</h2>
 ${tabellaNotturne(h)}
 <h2>Estate e inverno</h2>
-<p>Tre città cambiano le notturne con la stagione. Roma aggiunge il mercoledì e il giovedì a Trastevere e San Lorenzo da maggio a ottobre, e spegne il Centro Storico notturno e San Lorenzo in agosto. ${h.a('firenze', 'Firenze')} attiva la notturna solo da aprile a ottobre. ${h.a('palermo', 'Palermo')} anticipa il sabato sera alle 20:00 d’estate e lo posticipa alle 23:00 d’inverno.</p>
+<p>Tre città cambiano le notturne con la stagione. Roma aggiunge il mercoledì e il giovedì a Trastevere e San Lorenzo da maggio a ottobre, e in agosto spegne tutte e quattro le notturne: Centro Storico, Trastevere, San Lorenzo e Testaccio. ${h.a('firenze', 'Firenze')} attiva la notturna solo da aprile a ottobre. ${h.a('palermo', 'Palermo')} anticipa il sabato sera alle 20:00 d’estate e lo posticipa alle 23:00 d’inverno.</p>
 <h2>Prima di uscire la sera</h2>
 <p>Se torni in auto dopo mezzanotte, imposta l’ora del rientro e non quella della partenza: è l’ingresso che conta. Per una sola zona usa la pagina della città, per le altre ore del giorno ${h.a('attive-oggi', 'ZTL attive oggi')}, e se ormai il verbale è arrivato il ${h.a('multa', 'calcolo della multa ZTL')}.</p>`,
   },
@@ -55,7 +55,7 @@ ${tabellaNotturne(h)}
     body: (h) => `<h2>Every night ZTL on this site</h2>
 ${tabellaNotturne(h)}
 <h2>Summer and winter</h2>
-<p>Three cities change their night zones with the season. Rome adds Wednesday and Thursday in Trastevere and San Lorenzo from May to October, and switches off the Historic Centre night zone and San Lorenzo in August. ${h.a('firenze', 'Florence')} runs its night zone only from April to October. ${h.a('palermo', 'Palermo')} brings Saturday evening forward to 20:00 in summer and back to 23:00 in winter.</p>
+<p>Three cities change their night zones with the season. Rome adds Wednesday and Thursday in Trastevere and San Lorenzo from May to October, and switches off all four night zones in August: Historic Centre, Trastevere, San Lorenzo and Testaccio. ${h.a('firenze', 'Florence')} runs its night zone only from April to October. ${h.a('palermo', 'Palermo')} brings Saturday evening forward to 20:00 in summer and back to 23:00 in winter.</p>
 <h2>Before you go out in the evening</h2>
 <p>If you drive back after midnight, set the time of your return, not your departure: it is the entry that counts. For a single zone use the city page, for other times of day ${h.a('attive-oggi', 'ZTLs active today')}, and if the notice has already arrived the ${h.a('multa', 'ZTL fine calculator')}.</p>`,
   },

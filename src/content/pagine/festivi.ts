@@ -40,7 +40,7 @@ ${tabellaFestivi(h)}
 <h2>Le festività contate</h2>
 <p>Capodanno, Epifania, Pasqua, Lunedì dell’Angelo, Festa della Liberazione, Festa del Lavoro, Festa della Repubblica, Ferragosto, Ognissanti, Immacolata, Natale e Santo Stefano. Pasqua viene calcolata per ogni anno; la domenica è sempre un giorno festivo nel calcolo. Le chiusure straordinarie, come i grandi eventi o le domeniche ecologiche della ${h.a('fascia-verde', 'Fascia Verde')}, sono decise da ordinanze puntuali e non sono nel calcolo.</p>
 <h2>Agosto non è un festivo</h2>
-<p>Alcune città spengono le ZTL in estate, ma è una sospensione, non un festivo: Torino ferma la ZTL Centrale dal 10 al 23 agosto 2026, Roma spegne in agosto le notturne del Centro Storico e di San Lorenzo. Il 15 agosto, invece, è festivo ovunque. Per vedere l’effetto su una data precisa usa ${h.a('attive-oggi', 'ZTL attive oggi')}.</p>`,
+<p>Alcune città spengono le ZTL in estate, ma è una sospensione, non un festivo: Torino ferma la ZTL Centrale dal 10 al 23 agosto 2026, Roma spegne in agosto le notturne del Centro Storico, di Trastevere, di San Lorenzo e di Testaccio. Il 15 agosto, invece, è festivo ovunque. Per vedere l’effetto su una data precisa usa ${h.a('attive-oggi', 'ZTL attive oggi')}.</p>`,
   },
   en: {
     slug: 'ztl-public-holidays',
@@ -65,6 +65,6 @@ ${tabellaFestivi(h)}
 <h2>The holidays counted</h2>
 <p>New Year’s Day, Epiphany, Easter Sunday, Easter Monday, Liberation Day, Labour Day, Republic Day, Ferragosto, All Saints’ Day, the Immaculate Conception, Christmas Day and St Stephen’s Day. Easter is computed for each year; Sunday is always a holiday in the calculation. One-off closures, such as major events or the eco Sundays in the ${h.a('fascia-verde', 'Fascia Verde')}, are set by specific orders and are not in the calculation.</p>
 <h2>August is not a holiday</h2>
-<p>Some cities switch their ZTLs off in summer, but that is a suspension, not a holiday: Turin stops the ZTL Centrale from 10 to 23 August 2026, and Rome switches off the Historic Centre and San Lorenzo night zones in August. 15 August, on the other hand, is a holiday everywhere. To see the effect on a specific date use ${h.a('attive-oggi', 'ZTLs active today')}.</p>`,
+<p>Some cities switch their ZTLs off in summer, but that is a suspension, not a holiday: Turin stops the ZTL Centrale from 10 to 23 August 2026, and Rome switches off the Historic Centre, Trastevere, San Lorenzo and Testaccio night zones in August. 15 August, on the other hand, is a holiday everywhere. To see the effect on a specific date use ${h.a('attive-oggi', 'ZTLs active today')}.</p>`,
   },
 });

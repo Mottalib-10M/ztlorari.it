@@ -41,6 +41,11 @@ describe('orari', () => {
   });
   it('Roma notturna del Centro spenta in agosto, Trastevere notturna il mercoledì solo da maggio a ottobre', () => {
     expect(stato(z('roma', 'centro-notturna'), '2026-08-14', '23:30').attiva).toBe(false);
+    // Roma Mobilità (relu le 2026-12-10) : Trastevere et Testaccio notturne aussi spente en août.
+    expect(stato(z('roma', 'trastevere-notturna'), '2027-08-13', '23:30').attiva).toBe(false);
+    expect(stato(z('roma', 'testaccio'), '2027-08-13', '23:30').attiva).toBe(false);
+    expect(stato(z('roma', 'testaccio'), '2027-07-16', '23:30').attiva).toBe(true);
+    expect(stato(z('roma', 'trastevere-diurna'), '2027-08-13', '08:00').attiva).toBe(true);
     expect(stato(z('roma', 'trastevere-notturna'), '2026-06-03', '22:00').attiva).toBe(true);
     expect(stato(z('roma', 'trastevere-notturna'), '2026-11-11', '22:00').attiva).toBe(false);
   });
