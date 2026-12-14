@@ -12,7 +12,7 @@ import * as M from '../../lib/engine';
 import { P, type SourceKey } from '../../lib/engine/params';
 import { displayDate, formatMoney, formatNumber } from '../../lib/format';
 import { LANG_TAGS } from '../../data/site-config';
-import { readParams, str, num, updateURL } from '../../lib/url-state';
+import { readParams, str, num, updateURL, lienPartage } from '../../lib/url-state';
 import SelectField from '../ui/SelectField';
 import NumberField from '../ui/NumberField';
 import Toggle from '../ui/Toggle';
@@ -193,7 +193,7 @@ export function verdetto(z: M.Zona, attiva: boolean, l: L): { head: string; azio
 function Condividi({ l }: { l: L }) {
   const [fatto, setFatto] = useState(false);
   const via = async () => {
-    const url = window.location.href;
+    const url = lienPartage();
     try {
       if (navigator.share) { await navigator.share({ url, title: document.title }); return; }
       await navigator.clipboard.writeText(url); setFatto(true); setTimeout(() => setFatto(false), 2500);
